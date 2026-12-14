@@ -10,6 +10,8 @@ AWS 배지는 자유 이용 라이선스의 아이콘이 아니다. 해당 자�
 사용 규칙: https://aws.amazon.com/certification/policies/general-policies/
 출처: https://www.credly.com/org/amazon-web-services/badge/aws-certified-solutions-architect-professional
 출처: https://www.credly.com/org/amazon-web-services/badge/aws-certified-generative-ai-developer-professional
+출처: https://www.credly.com/badges/b44bc740-ea40-4b06-970c-f27b565702c3/public_url (개인 취득 검증 링크)
+이미지 원본: https://images.credly.com/images/4dc294f5-c8b8-4ff6-b853-0e6134f5e7ee/blob
 
 Claude Certified Architect — Foundations 배지: Anthropic의 공식 Credly 배지 원본.
 배지 이미지의 색·내용·모양은 변경하지 않았다. Credly 링크는 자격 종류 안내이며 개인 취득 검증 링크가 아니다.

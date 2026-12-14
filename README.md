@@ -11,7 +11,7 @@
 
 [Portfolio](https://youngsun-joung.web.app/) · [LinkedIn](https://www.linkedin.com/in/youngsun-joung-5b0584345) · [Velog](https://velog.io/@ys2357/posts) · joungyoungsun20@gmail.com
 
-<p align="center"><a href="https://www.credly.com/badges/cf570963-e9bf-4092-a8f7-507d364e75e6/public_url"><img src="assets/badges/aws-solutions-architect-professional.png" width="72" height="72" alt="AWS Certified Solutions Architect — Professional"></a> <a href="https://www.credly.com/badges/da186351-20d7-4b02-b92c-6bfcc67131c8/public_url"><img src="assets/badges/aws-generative-ai-developer-professional.png" width="72" height="72" alt="AWS Certified Generative AI Developer — Professional"></a> <a href="https://www.credly.com/badges/0a345420-190a-431d-98d0-76cb248c276f/public_url"><img src="assets/badges/claude-certified-architect-foundations.png" width="72" height="72" alt="Claude Certified Architect — Foundations"></a></p>
+<p align="center"><a href="https://www.credly.com/badges/cf570963-e9bf-4092-a8f7-507d364e75e6/public_url"><img src="assets/badges/aws-solutions-architect-professional.png" width="72" height="72" alt="AWS Certified Solutions Architect — Professional"></a> <a href="https://www.credly.com/badges/da186351-20d7-4b02-b92c-6bfcc67131c8/public_url"><img src="assets/badges/aws-generative-ai-developer-professional.png" width="72" height="72" alt="AWS Certified Generative AI Developer — Professional"></a> <a href="https://www.credly.com/badges/0a345420-190a-431d-98d0-76cb248c276f/public_url"><img src="assets/badges/claude-certified-architect-foundations.png" width="72" height="72" alt="Claude Certified Architect — Foundations"></a> <a href="https://www.credly.com/badges/b44bc740-ea40-4b06-970c-f27b565702c3/public_url"><img src="assets/badges/aws-partner-forward-deployed-engineer-fde-advanced.png" width="72" height="72" alt="AWS Partner: Forward Deployed Engineer (FDE) — Advanced"></a></p>
 
 </div>
 
@@ -35,6 +35,9 @@ I'm an AI engineer at **Megazone Cloud's AI Architect Unit**, with an M.S. in Ma
 
 <h3><img src="assets/icons/badge-check.svg" width="20" height="20" alt=""> Certifications</h3>
 <ul>
+<li><strong>AWS Partner: Forward Deployed Engineer (FDE) — Advanced</strong>
+<ul><li><sub>Nov 19, 2026</sub></li></ul>
+</li>
 <li><strong>Claude Certified Architect — Foundations</strong>
 <ul><li><sub>Oct 19, 2026</sub></li></ul>
 </li>
