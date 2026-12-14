@@ -12,6 +12,7 @@ AWS 배지는 자유 이용 라이선스의 아이콘이 아니다. 해당 자�
 출처: https://www.credly.com/org/amazon-web-services/badge/aws-certified-generative-ai-developer-professional
 출처: https://www.credly.com/badges/b44bc740-ea40-4b06-970c-f27b565702c3/public_url (개인 취득 검증 링크)
 이미지 원본: https://images.credly.com/images/4dc294f5-c8b8-4ff6-b853-0e6134f5e7ee/blob
+출처: https://www.credly.com/badges/03f097fd-db1c-426d-aff7-7318eb47329c/public_url (GenAI Early Adopter, 자산 보관용)
 
 Claude Certified Architect — Foundations 배지: Anthropic의 공식 Credly 배지 원본.
 배지 이미지의 색·내용·모양은 변경하지 않았다. Credly 링크는 자격 종류 안내이며 개인 취득 검증 링크가 아니다.
@@ -38,14 +39,26 @@ TypeScript: #3178C6
 출처: https://raw.githubusercontent.com/simple-icons/simple-icons/dc7b10662a0a2cfdfc9305e2a2b06c023c30724a/icons/typescript.svg
 FastAPI: #009688
 출처: https://raw.githubusercontent.com/simple-icons/simple-icons/dc7b10662a0a2cfdfc9305e2a2b06c023c30724a/icons/fastapi.svg
-Streamlit: #FF4B4B
-출처: https://raw.githubusercontent.com/simple-icons/simple-icons/dc7b10662a0a2cfdfc9305e2a2b06c023c30724a/icons/streamlit.svg
 React: #61DAFB
 출처: https://raw.githubusercontent.com/simple-icons/simple-icons/dc7b10662a0a2cfdfc9305e2a2b06c023c30724a/icons/react.svg
+Bun: #000000
+출처: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/bun.svg
+MCP: #000000
+출처: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/modelcontextprotocol.svg
+LiteLLM: #0117BE
+출처: https://docs.litellm.ai/img/brand/litellm-monogram-blue.svg
+AWS CDK: #C925D1
+출처: https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/main/dist/DeveloperTools/CloudDevelopmentKit.png
+Terraform: #844FBA
+출처: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/terraform.svg
+Docker: #6172FF
+출처: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/docker.svg
 Google Cloud: #4285F4
 출처: https://raw.githubusercontent.com/simple-icons/simple-icons/dc7b10662a0a2cfdfc9305e2a2b06c023c30724a/icons/googlecloud.svg
-Firebase: #DD2C00
-출처: https://raw.githubusercontent.com/simple-icons/simple-icons/dc7b10662a0a2cfdfc9305e2a2b06c023c30724a/icons/firebase.svg
+OpenSearch: #005EB8
+출처: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/opensearch.svg
+PostgreSQL: #4169E1
+출처: https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/postgresql.svg
 Claude: #D97757
 출처: https://raw.githubusercontent.com/lobehub/lobe-icons/c385b2b8d1f9e19aa86e628d4e23c91ee1111a47/packages/static-svg/icons/claude-color.svg
 Codex: #3941FF (컬러 도안에서 가져온 배지 배경색)
@@ -56,10 +69,10 @@ Antigravity: #FFFFFF
 출처: https://raw.githubusercontent.com/lobehub/lobe-icons/c385b2b8d1f9e19aa86e628d4e23c91ee1111a47/packages/static-svg/icons/antigravity-color.svg
 
 LobeHub 로고 (AWS, Claude, Codex, Antigravity): MIT, tech-stack/LICENSE.txt.
-Simple Icons (LangChain, LangGraph, Python, TypeScript, FastAPI, Streamlit, React, Google Cloud, Firebase): CC0, 제품 도안을 브랜드 대표색으로 표시했다.
+Simple Icons (LangChain, LangGraph, Python, TypeScript, FastAPI, React, Bun, MCP, Terraform, Docker, Google Cloud, OpenSearch, PostgreSQL): CC0, 제품 도안을 브랜드 대표색으로 표시했다.
 색상·공식 원출처: https://github.com/simple-icons/simple-icons/blob/develop/data/simple-icons.json
-Strands, Kiro: 공식 사이트의 SVG 원본.
-Bedrock, AgentCore: AWS Labs의 AWS 공식 아키텍처 아이콘 PNG 원본.
+Strands, Kiro, LiteLLM: 공식 사이트의 SVG 원본.
+Bedrock, AgentCore, AWS CDK: AWS Labs의 AWS 공식 아키텍처 아이콘 PNG 원본.
 사용 안내: https://aws.amazon.com/architecture/icons/
 로고의 상표권은 각 소유자에게 있다. 제품 사용을 표시하며 제휴·후원을 뜻하지 않는다.
 

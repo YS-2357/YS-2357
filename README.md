@@ -53,12 +53,11 @@ I'm an AI engineer at **Megazone Cloud's AI Architect Unit**, with an M.S. in Ma
 
 | Area | Technologies |
 |---|---|
-| **AWS · GenAI & Deployment** | ![AWS](assets/tech-stack/aws.svg) ![Amazon Bedrock](assets/tech-stack/bedrock.svg) ![Strands SDK](assets/tech-stack/strands.svg) ![AgentCore](assets/tech-stack/agentcore.svg) |
-| **AI Frameworks** | ![LangChain](assets/tech-stack/langchain.svg) ![LangGraph](assets/tech-stack/langgraph.svg) |
-| **Languages** | ![Python](assets/tech-stack/python.svg) ![TypeScript](assets/tech-stack/typescript.svg) |
-| **App Frameworks** | ![FastAPI](assets/tech-stack/fastapi.svg) ![Streamlit](assets/tech-stack/streamlit.svg) ![React](assets/tech-stack/react.svg) |
-| **Other Cloud** | ![Google Cloud](assets/tech-stack/googlecloud.svg) ![Firebase](assets/tech-stack/firebase.svg) |
-| **Development Tools** | ![Claude](assets/tech-stack/claude.svg) ![Codex](assets/tech-stack/codex.svg) ![Kiro](assets/tech-stack/kiro.svg) ![Antigravity](assets/tech-stack/antigravity.svg) |
+| **AWS · GenAI** | ![AWS](assets/tech-stack/aws.svg) ![Amazon Bedrock](assets/tech-stack/bedrock.svg) ![AgentCore](assets/tech-stack/agentcore.svg) ![Strands SDK](assets/tech-stack/strands.svg) |
+| **Agent & LLM Infra** | ![MCP](assets/tech-stack/mcp.svg) ![LiteLLM](assets/tech-stack/litellm.svg) ![LangGraph](assets/tech-stack/langgraph.svg) ![LangChain](assets/tech-stack/langchain.svg) |
+| **Cloud, IaC & Data** | ![AWS CDK](assets/tech-stack/cdk.svg) ![Terraform](assets/tech-stack/terraform.svg) ![Docker](assets/tech-stack/docker.svg) ![Google Cloud](assets/tech-stack/googlecloud.svg) ![OpenSearch](assets/tech-stack/opensearch.svg) ![PostgreSQL](assets/tech-stack/postgresql.svg) |
+| **Languages & App** | ![Python](assets/tech-stack/python.svg) ![TypeScript](assets/tech-stack/typescript.svg) ![FastAPI](assets/tech-stack/fastapi.svg) ![React](assets/tech-stack/react.svg) ![Bun](assets/tech-stack/bun.svg) |
+| **Development Tools** | ![Claude](assets/tech-stack/claude.svg) ![Codex](assets/tech-stack/codex.svg) ![Antigravity](assets/tech-stack/antigravity.svg) ![Kiro](assets/tech-stack/kiro.svg) |
 
 ### Projects
 
